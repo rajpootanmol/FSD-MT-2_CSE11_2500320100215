@@ -42,6 +42,14 @@ app.get("/", (req, res) => {
 
 app.use("/api/rooms", require("./routes/roomRoutes"));
 
+// Customer Routes
+
+app.use("/api/customers", require("./routes/customerRoutes"));
+
+// Booking Routes
+
+app.use("/api/bookings", require("./routes/bookingRoutes"));
+
 
 // Error Handling Middleware
 
